@@ -1,0 +1,7 @@
+create database bai2Ss5;
+use bai2Ss5;
+
+SELECT restaurant_name, created_at
+FROM Restaurants
+ORDER BY created_at DESC
+LIMIT 5;
